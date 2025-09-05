@@ -69,3 +69,5 @@ let dict = {'UUC':'F','UUU':'F','UUA':'L','UUG':'L','CUU':'L','CUC':'L','CUA':'L
 function protein(rna){
   return rna.replace(/.{3}/g, function(r){ return dict[r] || '' });
 }
+
+// or
