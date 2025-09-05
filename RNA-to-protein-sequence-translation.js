@@ -60,3 +60,6 @@ Amino Acid Dictionary
     // Stop codon
     'UAA':'Stop', 'UGA':'Stop', 'UAG':'Stop', 
 */
+
+
+// Solution
